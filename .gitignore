@@ -1,0 +1,22 @@
+# Variables
+.env
+.env.local
+.env.production
+config/local.php
+
+# Dependencies
+vendor/
+
+# System files
+.DS_Store        # macOS
+Thumbs.db        # Windows
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# IDE
+.vscode/settings.json
+.idea/
