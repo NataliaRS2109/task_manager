@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# If the requested file exists, serve it directly (CSS, JS, images, etc.)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Redirect all other requests to the front controller
+RewriteRule ^ public/index.php [QSA,L]
