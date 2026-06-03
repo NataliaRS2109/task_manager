@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.09 0.03 280);
+  --color-foreground: oklch(0.97 0.01 280);
+  --color-surface: oklch(0.18 0.07 277);
+  --color-surface-2: oklch(0.22 0.09 277);
+  --color-deep: oklch(0.30 0.14 275);
+  --color-card: oklch(0.18 0.07 277);
+  --color-card-foreground: oklch(0.97 0.01 280);
+  --color-popover: oklch(0.18 0.07 277);
+  --color-popover-foreground: oklch(0.97 0.01 280);
+  --color-primary: oklch(0.54 0.22 277);
+  --color-primary-foreground: oklch(0.99 0 0);
+  --color-primary-glow: oklch(0.72 0.18 285);
+  --color-secondary: oklch(0.24 0.09 277);
+  --color-secondary-foreground: oklch(0.97 0.01 280);
+  --color-muted: oklch(0.22 0.07 277);
+  --color-muted-foreground: oklch(0.68 0.05 280);
+  --color-accent: oklch(0.30 0.14 275);
+  --color-accent-foreground: oklch(0.97 0.01 280);
+  --color-destructive: oklch(0.71 0.18 22);
+  --color-destructive-foreground: oklch(0.99 0 0);
+  --color-success: oklch(0.78 0.15 175);
+  --color-warning: oklch(0.83 0.16 85);
+  --color-border: oklch(1 0 0 / 8%);
+  --color-input: oklch(1 0 0 / 10%);
+  --color-ring: oklch(0.54 0.22 277);
+
+  --color-sidebar: oklch(0.11 0.04 280);
+  --color-sidebar-foreground: oklch(0.97 0.01 280);
+  --color-sidebar-primary: oklch(0.54 0.22 277);
+  --color-sidebar-primary-foreground: oklch(0.99 0 0);
+  --color-sidebar-accent: oklch(0.22 0.09 277);
+  --color-sidebar-accent-foreground: oklch(0.97 0.01 280);
+  --color-sidebar-border: oklch(1 0 0 / 6%);
+  --color-sidebar-ring: oklch(0.54 0.22 277);
+
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+
+  --radius: 0.875rem;
+
+  --background-image-gradient-primary: linear-gradient(135deg, oklch(0.54 0.22 277), oklch(0.72 0.18 285));
+  --background-image-gradient-deep: linear-gradient(160deg, oklch(0.18 0.07 277) 0%, oklch(0.30 0.14 275) 55%, oklch(0.54 0.22 277) 100%);
+  --shadow-elegant: 0 30px 80px -30px oklch(0.54 0.22 277 / 40%);
+  --shadow-card: 0 10px 30px -15px oklch(0.05 0.02 280 / 70%);
+
+}

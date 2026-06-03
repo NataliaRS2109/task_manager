@@ -4,6 +4,7 @@ session_start();
 
 // Core dependencies
 require_once dirname(__DIR__) . "/config/database.php";
+require_once dirname(__DIR__) . '/config/assets.php';  
 require_once dirname(__DIR__) . "/core/Model.php";
 require_once dirname(__DIR__) . "/core/Controller.php";
 require_once dirname(__DIR__) . "/core/Router.php";
